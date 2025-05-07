@@ -1,0 +1,11 @@
+Lazy Darwin aims to fulfil the following goals:
+1. It must be completely free and open-source.
+2. It must have truly exceptional glyph coverage, covering a wide array of distinct usage cases:
+   1. It must cover all languages using the Latin script listed in [Hyperglot](https://hyperglot.rosettatype.com/), following also the work of Christoph Koeberlin, who established a set of comprehensive [Latin Character Sets](https://christoph.koe.berlin/articles/en/more_latin/) covering all languages in [Hyperglot](https://hyperglot.rosettatype.com/) using the Latin script. A leading example of a font having this coverage is Christoph's [Pangea](https://fontwerk.com/en/fonts/pangea-superfamily).
+   2. Similarly, it must also cover all languages using the Cyrillic script listed in [Hyperglot](https://hyperglot.rosettatype.com/), including historical usage.
+   3. It must cover Greek, including advanced, historical, and specialised usage such as [polytonic Greek](https://en.wikipedia.org/wiki/Greek_diacritics), [Pontic Greek](https://en.wikipedia.org/wiki/Pontic_Greek#Alphabets), etc.
+   4. (†) Extending the coverage of Darwin to even more languages using different scripts _eventually_ is also [under consideration](https://github.com/topological-modular-forms/Darwin-Typeface/issues/1).
+   5. In addition to language support, Darwin must also provide extensive support for usage in linguistics, supporting the [IPA](https://en.wikipedia.org/wiki/International_Phonetic_Alphabet), [americanist phonetic notation](https://en.wikipedia.org/wiki/Americanist_phonetic_notation), the [extIPA](https://en.wikipedia.org/wiki/Extensions_to_the_International_Phonetic_Alphabet), etc.
+   6. Finally, Darwin should support medievalist usage as defined by the [Medieval Unicode Font Initiative](https://mufi.info/).
+3. It must come with a great number of optical sizes, from the smallest footnotes (~5pt), through headlines (~24pt), all the way up to book covers (~72pt).
+4. It must come with a high-quality and extensive family of math fonts of matching style and an accompanying LaTeX package.

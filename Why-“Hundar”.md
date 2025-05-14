@@ -1,4 +1,4 @@
-The Lazy Darwin typeface is named after my dog, Darwin, who was in turn named so by my mother, after Charles Darwin:
+Hundar is Swedish for "dogs". Originally, the typeface used to be called Darwin, after my dog, who was in turn named so by my mother, after Charles Darwin.
 
 <p align="center"><img src="https://github.com/The-EPL-Type-Foundry/Lazy-Darwin/blob/main/documentation/logo2.png" width="450"/></p>
 
